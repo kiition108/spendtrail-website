@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  
+
   <!-- Home Page -->
   <url>
     <loc>https://spendtrail.app/</loc>
@@ -14,6 +14,14 @@
     </image:image>
   </url>
   
+  <!-- SpendHike Project Page -->
+  <url>
+    <loc>https://spendtrail.app/spendhike.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
   <!-- Privacy Policy -->
   <url>
     <loc>https://spendtrail.app/privacy.html</loc>

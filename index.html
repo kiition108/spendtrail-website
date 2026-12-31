@@ -6,23 +6,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Primary Meta Tags -->
-    <title>SpendHike &amp; SpendTrail - Financial Management Apps</title>
-    <meta name="title" content="SpendHike & SpendTrail - Financial Management Apps">
+    <title>WebDuality | SpendTrail &amp; SpendHike Apps</title>
+    <meta name="title" content="WebDuality | SpendTrail & SpendHike Apps">
     <meta name="description"
-        content="Explore SpendHike for construction site financial and labour management, or SpendTrail for personal and group expense tracking.">
+        content="WebDuality is the app store for SpendTrail and SpendHike: personal expense tracking and construction site financial management.">
     <meta name="keywords"
-        content="SpendHike, SpendTrail, construction site finance, labour management, expense tracking, group expenses, money manager">
+        content="WebDuality, app store, SpendHike, SpendTrail, Android APK, construction site finance, labour management, expense tracking, group expenses">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://webduality.app/">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://spendtrail.app/">
-    <meta property="og:title" content="SpendHike & SpendTrail - Financial Management Apps">
+    <meta property="og:url" content="https://webduality.app/">
+    <meta property="og:title" content="WebDuality | SpendTrail & SpendHike Apps">
     <meta property="og:description"
         content="Explore construction site financial management with SpendHike and personal expense tracking with SpendTrail.">
-    <meta property="og:image" content="https://spendtrail.app/icon-512.png">
+    <meta property="og:image" content="https://webduality.app/icon-512.png">
+    <meta property="og:site_name" content="WebDuality">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="WebDuality | SpendTrail &amp; SpendHike Apps">
+    <meta name="twitter:description"
+        content="Construction site financial management and personal or group expense tracking.">
+    <meta name="twitter:image" content="https://webduality.app/icon-512.png">
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="icon-512.png">
     <link rel="stylesheet" href="style.css">
     <link rel="manifest" href="manifest.json">
     <meta name="theme-color" content="#667eea">
@@ -31,9 +42,48 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "SpendHike & SpendTrail",
-      "url": "https://spendtrail.app/"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "WebDuality",
+          "url": "https://webduality.app/",
+          "publisher": {
+            "@type": "Organization",
+            "name": "WebDuality",
+            "url": "https://webduality.app/"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "SpendTrail",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Android",
+          "description": "Automatic personal and group expense tracking from SMS and Gmail.",
+          "url": "https://webduality.app/",
+          "image": "https://webduality.app/icon-512.png",
+          "downloadUrl": "https://webduality.app/downloads/SpendTrail-v1.0.0-release-20260123.apk",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "SpendHike",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Android",
+          "description": "Construction site financial and labour management.",
+          "url": "https://webduality.app/spendhike.html",
+          "image": "https://webduality.app/assets/spendhike/dashboard.webp",
+          "downloadUrl": "https://github.com/codhunk/spendhike/releases/download/PreRelease/SpendHike_v1.0.apk",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        }
+      ]
     }
     </script>
 </head>
@@ -268,16 +318,20 @@
     </main>
 
     <footer class="footer">
-        <h2 style="font-weight: 800; color: var(--primary);">SpendHike &amp; SpendTrail</h2>
+        <h2 style="font-weight: 800; color: var(--primary);">WebDuality</h2>
         <div class="footer-links">
             <a href="privacy.html">Privacy</a>
             <a href="terms.html">Terms</a>
             <a href="mailto:support@spendtrail.app">Support</a>
         </div>
-        <p>&copy; 2026 SpendTrail Finance AI. All rights reserved.</p>
+        <p>&copy; <span class="current-year"></span> WebDuality. All rights reserved.</p>
     </footer>
 
     <script>
+        document.querySelectorAll('.current-year').forEach((element) => {
+            element.textContent = new Date().getFullYear();
+        });
+
         const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
         const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
 

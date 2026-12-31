@@ -9,15 +9,53 @@
         content="Manage construction site finances with SpendHike. Track income, expenses, and balances by site, share ledgers, and download accounting-style PDF reports.">
     <meta name="keywords"
         content="SpendHike, construction finance management, site expense tracking, construction ledger, labour management">
-    <link rel="canonical" href="https://spendtrail.app/spendhike.html">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://webduality.app/spendhike.html">
+    <link rel="alternate" hreflang="en" href="https://webduality.app/spendhike.html">
+    <meta property="og:type" content="product">
+    <meta property="og:url" content="https://webduality.app/spendhike.html">
+    <meta property="og:title" content="SpendHike - Construction Site Financial Management">
+    <meta property="og:description"
+        content="Track income, expenses, balances, ledgers, and labour across construction sites.">
+    <meta property="og:image" content="https://webduality.app/assets/spendhike/dashboard.webp">
+    <meta property="og:site_name" content="WebDuality">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SpendHike - Construction Site Financial Management">
+    <meta name="twitter:description"
+        content="Site-wise expenses, ledgers, reports, and labour management for construction projects.">
+    <meta name="twitter:image" content="https://webduality.app/assets/spendhike/dashboard.webp">
     <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="icon-512.png">
     <link rel="stylesheet" href="style.css">
     <meta name="theme-color" content="#667eea">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "SpendHike",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Android",
+      "description": "Construction site financial management with income and expense tracking, project ledgers, PDF reports, and labour management.",
+      "url": "https://webduality.app/spendhike.html",
+      "image": "https://webduality.app/assets/spendhike/dashboard.webp",
+      "downloadUrl": "https://github.com/codhunk/spendhike/releases/download/PreRelease/SpendHike_v1.0.apk",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WebDuality",
+        "url": "https://webduality.app/"
+      }
+    }
+    </script>
 </head>
 
 <body>
     <header class="spendhike-hero">
-        <a class="spendhike-home" href="index.html">← Back to SpendTrail</a>
+        <a class="spendhike-home" href="index.html">← Back to WebDuality</a>
         <div class="spendhike-hero-content">
             <p class="spendhike-kicker">Construction project management</p>
             <h1>SpendHike</h1>
@@ -78,8 +116,13 @@
             <a href="index.html">SpendTrail Home</a>
             <a href="mailto:support@spendtrail.app">Support</a>
         </div>
-        <p>&copy; 2026 SpendHike. All rights reserved.</p>
+        <p>&copy; <span class="current-year"></span> WebDuality. All rights reserved.</p>
     </footer>
+    <script>
+        document.querySelectorAll('.current-year').forEach((element) => {
+            element.textContent = new Date().getFullYear();
+        });
+    </script>
 </body>
 
 </html>

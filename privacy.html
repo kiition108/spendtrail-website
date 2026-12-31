@@ -9,18 +9,18 @@
     <meta name="title" content="Privacy Policy - SpendTrail | How We Protect Your Data">
     <meta name="description" content="Learn how SpendTrail protects your financial data, handles Gmail API access, and ensures your privacy. GDPR compliant expense tracking app.">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://spendtrail.app/privacy.html">
+    <link rel="canonical" href="https://webduality.app/privacy.html">
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="article">
-    <meta property="og:url" content="https://spendtrail.app/privacy.html">
+    <meta property="og:url" content="https://webduality.app/privacy.html">
     <meta property="og:title" content="Privacy Policy - SpendTrail">
     <meta property="og:description" content="How SpendTrail protects your financial data and ensures your privacy.">
-    <meta property="og:image" content="https://spendtrail.app/icon-512.png">
+    <meta property="og:image" content="https://webduality.app/icon-512.png">
     
     <!-- Twitter -->
     <meta property="twitter:card" content="summary">
-    <meta property="twitter:url" content="https://spendtrail.app/privacy.html">
+    <meta property="twitter:url" content="https://webduality.app/privacy.html">
     <meta property="twitter:title" content="Privacy Policy - SpendTrail">
     <meta property="twitter:description" content="How SpendTrail protects your financial data and ensures your privacy.">
     
@@ -211,7 +211,12 @@
 
     <div class="footer">
         <p><a href="index.html">← Back to Home</a></p>
-        <p>&copy; 2026 SpendTrail. All rights reserved.</p>
+        <p>&copy; <span class="current-year"></span> WebDuality. All rights reserved.</p>
     </div>
+    <script>
+        document.querySelectorAll('.current-year').forEach((element) => {
+            element.textContent = new Date().getFullYear();
+        });
+    </script>
 </body>
 </html>

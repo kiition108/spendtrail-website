@@ -9,18 +9,18 @@
     <meta name="title" content="Terms of Service - SpendTrail | User Agreement">
     <meta name="description" content="Read SpendTrail's Terms of Service to understand your rights and responsibilities when using our expense tracking app.">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://spendtrail.app/terms.html">
+    <link rel="canonical" href="https://webduality.app/terms.html">
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="article">
-    <meta property="og:url" content="https://spendtrail.app/terms.html">
+    <meta property="og:url" content="https://webduality.app/terms.html">
     <meta property="og:title" content="Terms of Service - SpendTrail">
     <meta property="og:description" content="SpendTrail's Terms of Service and user agreement.">
-    <meta property="og:image" content="https://spendtrail.app/icon-512.png">
+    <meta property="og:image" content="https://webduality.app/icon-512.png">
     
     <!-- Twitter -->
     <meta property="twitter:card" content="summary">
-    <meta property="twitter:url" content="https://spendtrail.app/terms.html">
+    <meta property="twitter:url" content="https://webduality.app/terms.html">
     <meta property="twitter:title" content="Terms of Service - SpendTrail">
     <meta property="twitter:description" content="SpendTrail's Terms of Service and user agreement.">
     
@@ -261,7 +261,12 @@
 
     <div class="footer">
         <p><a href="index.html">← Back to Home</a></p>
-        <p>&copy; 2026 SpendTrail. All rights reserved.</p>
+        <p>&copy; <span class="current-year"></span> WebDuality. All rights reserved.</p>
     </div>
+    <script>
+        document.querySelectorAll('.current-year').forEach((element) => {
+            element.textContent = new Date().getFullYear();
+        });
+    </script>
 </body>
 </html>

@@ -1,7 +1,7 @@
 {
-  "name": "SpendTrail",
-  "short_name": "SpendTrail",
-  "description": "Effortless expense tracking powered by AI",
+  "name": "WebDuality",
+  "short_name": "WebDuality",
+  "description": "WebDuality app store for SpendTrail and SpendHike",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",

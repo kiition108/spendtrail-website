@@ -2,12 +2,12 @@ User-agent: *
 Allow: /
 
 # Sitemaps
-Sitemap: https://spendtrail.app/sitemap.xml
+Sitemap: https://webduality.app/sitemap.xml
 
 # Crawl-delay
 Crawl-delay: 1
 
-# Disallow admin pages (if any in future)
+# Disallow private or dynamic paths
 Disallow: /admin/
 Disallow: /api/
 

@@ -3,6 +3,7 @@ Allow: /
 
 # Sitemaps
 Sitemap: https://webduality.app/sitemap.xml
+Host: webduality.app
 
 # Crawl-delay
 Crawl-delay: 1

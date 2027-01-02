@@ -4,25 +4,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SpendHike - Construction Site Financial Management</title>
+    <title>SpendHike | Construction Site Expense &amp; Labour Management App</title>
+    <meta name="title" content="SpendHike | Construction Site Expense & Labour Management App">
     <meta name="description"
-        content="Manage construction site finances with SpendHike. Track income, expenses, and balances by site, share ledgers, and download accounting-style PDF reports.">
+        content="Download SpendHike to manage construction sites, labour, attendance, expenses, payment ledgers, and financial reports from one Android app.">
     <meta name="keywords"
-        content="SpendHike, construction finance management, site expense tracking, construction ledger, labour management">
+        content="SpendHike, construction site expense app, contractor app, labour management app, construction attendance tracking, site ledger, payment ledger, expense reports">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://webduality.app/spendhike.html">
     <link rel="alternate" hreflang="en" href="https://webduality.app/spendhike.html">
+    <link rel="alternate" hreflang="x-default" href="https://webduality.app/spendhike.html">
     <meta property="og:type" content="product">
     <meta property="og:url" content="https://webduality.app/spendhike.html">
-    <meta property="og:title" content="SpendHike - Construction Site Financial Management">
+    <meta property="og:title" content="SpendHike | Construction Site Expense & Labour Management App">
     <meta property="og:description"
-        content="Track income, expenses, balances, ledgers, and labour across construction sites.">
+        content="Manage sites, labour, attendance, expenses, payments, ledgers, and financial reports with SpendHike.">
     <meta property="og:image" content="https://webduality.app/assets/spendhike/dashboard.webp">
     <meta property="og:site_name" content="WebDuality">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="SpendHike - Construction Site Financial Management">
+    <meta name="twitter:title" content="SpendHike | Construction Site Expense & Labour Management App">
     <meta name="twitter:description"
-        content="Site-wise expenses, ledgers, reports, and labour management for construction projects.">
+        content="Construction site expense, payment ledger, labour, attendance, and reporting management.">
     <meta name="twitter:image" content="https://webduality.app/assets/spendhike/dashboard.webp">
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="apple-touch-icon" href="icon-512.png">
@@ -31,24 +33,78 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "SpendHike",
-      "applicationCategory": "FinanceApplication",
-      "operatingSystem": "Android",
-      "description": "Construction site financial management with income and expense tracking, project ledgers, PDF reports, and labour management.",
-      "url": "https://webduality.app/spendhike.html",
-      "image": "https://webduality.app/assets/spendhike/dashboard.webp",
-      "downloadUrl": "https://github.com/codhunk/spendhike/releases/download/PreRelease/SpendHike_v1.0.apk",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "WebDuality",
-        "url": "https://webduality.app/"
-      }
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "SpendHike",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Android",
+          "description": "Construction site financial and labour management with site-wise expenses, attendance, payment ledgers, labour transfers, and PDF reports.",
+          "url": "https://webduality.app/spendhike.html",
+          "image": "https://webduality.app/assets/spendhike/dashboard.webp",
+          "downloadUrl": "https://github.com/codhunk/spendhike/releases/download/PreRelease/SpendHike_v1.0.1.apk",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "WebDuality",
+            "url": "https://webduality.app/"
+          },
+          "featureList": "Multi-site management, labour and attendance tracking, labour transfers, payment ledgers, expense management, site-wise financial reports"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "WebDuality",
+              "item": "https://webduality.app/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "SpendHike",
+              "item": "https://webduality.app/spendhike.html"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is SpendHike?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SpendHike is a contractor and labour management app for construction sites. It combines site-wise expenses, attendance, labour records, payment ledgers, transfers, and financial reports."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I manage multiple construction sites?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. SpendHike lets contractors manage multiple sites, filter dashboards by site and date, and review separate ledger and expense records for each project."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can SpendHike track labour attendance and payments?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SpendHike provides labour records, attendance tracking, work allocation, labour transfers, advances, pending payments, and payment ledgers."
+          }
+        }
+      ]
     }
     </script>
 </head>
@@ -62,7 +118,7 @@
             <p class="spendhike-tagline">Site-wise expense management, all in one place.</p>
             <p class="spendhike-intro">A financial management system for construction sites, bringing site-wise
                 expenses, ledger management, and labour management together.</p>
-            <a class="btn btn-white" href="https://github.com/codhunk/spendhike/releases/download/PreRelease/SpendHike_v1.0.apk"
+            <a class="btn btn-white" href="https://github.com/codhunk/spendhike/releases/download/PreRelease/SpendHike_v1.0.1.apk"
                 target="_blank" rel="noopener noreferrer">Download SpendHike for Android</a>
         </div>
     </header>
@@ -80,19 +136,19 @@
 
         <section class="spendhike-features" aria-label="SpendHike features">
             <article class="spendhike-feature">
-                <span aria-hidden="true">📍</span>
+                <span class="feature-icon realtime-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
                 <h3>Track by site</h3>
                 <p>View income, expenses, and balances across your construction sites, with dashboard filters for site
                     and date.</p>
             </article>
             <article class="spendhike-feature">
-                <span aria-hidden="true">📒</span>
+                <span class="feature-icon realtime-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/><path d="M8 7h8M8 11h8"/></svg></span>
                 <h3>Dedicated ledgers</h3>
                 <p>Review every transaction and download accounting-style PDF reports showing opening and closing
                     balances.</p>
             </article>
             <article class="spendhike-feature">
-                <span aria-hidden="true">📤</span>
+                <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4M8.6 13.5l6.8 4"/></svg></span>
                 <h3>Share reports securely</h3>
                 <p>Email a ledger as a PDF attachment or share it through a secure, time-limited WhatsApp link.</p>
             </article>
@@ -105,16 +161,35 @@
                 <p>With clear reports and access controls for team members, SpendHike makes it easier to see where
                     money is going and keep each project’s records organized.</p>
             </div>
-            <a class="btn" href="https://github.com/codhunk/spendhike/releases/download/PreRelease/SpendHike_v1.0.apk"
+            <a class="btn" href="https://github.com/codhunk/spendhike/releases/download/PreRelease/SpendHike_v1.0.1.apk"
                 target="_blank" rel="noopener noreferrer">Get the Android app</a>
+        </section>
+
+        <section class="spendhike-faq" aria-labelledby="spendhike-faq-title">
+            <div class="section-title">
+                <h2 id="spendhike-faq-title">SpendHike FAQs</h2>
+                <p>Common questions about construction site and labour management.</p>
+            </div>
+            <article>
+                <h3>What is SpendHike?</h3>
+                <p>SpendHike is a contractor and labour management app for construction sites. It combines site-wise expenses, attendance, labour records, payment ledgers, transfers, and financial reports.</p>
+            </article>
+            <article>
+                <h3>Can I manage multiple construction sites?</h3>
+                <p>Yes. SpendHike lets contractors manage multiple sites, filter dashboards by site and date, and review separate ledger and expense records for each project.</p>
+            </article>
+            <article>
+                <h3>Can SpendHike track labour attendance and payments?</h3>
+                <p>SpendHike provides labour records, attendance tracking, work allocation, labour transfers, advances, pending payments, and payment ledgers.</p>
+            </article>
         </section>
     </main>
 
     <footer class="footer">
         <h2 style="font-weight: 800; color: var(--primary);">SpendHike</h2>
         <div class="footer-links">
-            <a href="index.html">SpendTrail Home</a>
-            <a href="mailto:support@spendtrail.app">Support</a>
+            <a href="index.html">WebDuality Home</a>
+            <a href="mailto:support@webduality.app">Support</a>
         </div>
         <p>&copy; <span class="current-year"></span> WebDuality. All rights reserved.</p>
     </footer>

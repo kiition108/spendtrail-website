@@ -5,24 +5,28 @@
   <!-- Home Page -->
   <url>
     <loc>https://webduality.app/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://webduality.app/icon-512.png</image:loc>
-      <image:title>SpendTrail App Icon</image:title>
+      <image:title>WebDuality SpendTrail and SpendHike App Platform</image:title>
     </image:image>
   </url>
   
   <!-- SpendHike Project Page -->
   <url>
     <loc>https://webduality.app/spendhike.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://webduality.app/assets/spendhike/dashboard.webp</image:loc>
       <image:title>SpendHike Construction Site Dashboard</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://webduality.app/assets/spendhike/labour-management.webp</image:loc>
+      <image:title>SpendHike Labour and Attendance Management</image:title>
     </image:image>
     <image:image>
       <image:loc>https://webduality.app/assets/spendhike/project-ledgers.webp</image:loc>
@@ -32,12 +36,16 @@
       <image:loc>https://webduality.app/assets/spendhike/financial-reports.webp</image:loc>
       <image:title>SpendHike Financial Reports</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://webduality.app/assets/spendhike/expense-categories.webp</image:loc>
+      <image:title>SpendHike Site Expense Categories</image:title>
+    </image:image>
   </url>
 
   <!-- Privacy Policy -->
   <url>
     <loc>https://webduality.app/privacy.html</loc>
-    <lastmod>2026-01-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -45,7 +53,7 @@
   <!-- Terms of Service -->
   <url>
     <loc>https://webduality.app/terms.html</loc>
-    <lastmod>2026-01-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
